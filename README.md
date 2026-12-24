@@ -1,8 +1,8 @@
 ### Hi there 👋
 
-I'm a frontend web developer specalized in _react_ and _typescript_.
+I'm a product engineer specialized in _react_ and _typescript_.
 
-Check out my current project, a self-hostable password manager: **[passmgr](https://github.com/bastipnt/passmgr)**
+Check out my current project, a self-hostable password manager: **[lutrel](https://github.com/lutrel/lutrel)**
 
 Also check out my other project, a website that shows you how to protect your online privacy:
 **[online-privacy.bastipnt.de](https://online-privacy.bastipnt.de/)**
